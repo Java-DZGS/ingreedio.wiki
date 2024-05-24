@@ -1,0 +1,1 @@
+Frontend deploy is located at https://ingreedio-em77pqkvxa-ew.a.run.app/
