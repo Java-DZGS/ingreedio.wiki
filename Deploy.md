@@ -1,1 +1,3 @@
-Frontend deploy is located at https://ingreedio-em77pqkvxa-ew.a.run.app/
+Deploy is located at:
+- frontend: https://ingreedio-em77pqkvxa-ew.a.run.app/
+- backend: https://ingreedio-api-em77pqkvxa-ew.a.run.app/
